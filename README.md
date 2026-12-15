@@ -1,4 +1,4 @@
-<h1 align="center">Hi 👋, I'm Rick</h1>
+<h1 align="center">Hi 👋, I'm Ricardo</h1>
 <h3 align="center">A passionate freelance Web developer</h3>
 
 - 💬 Ask me about **HTML, CSS, Javascript and PHP**
